@@ -1,20 +1,10 @@
 {
-  "weekKey": "2026-11-23",
-  "weekLabel": "Semana 48",
-  "publishedAt": "2026-11-26T11:29:50.270Z",
+  "weekKey": "2026-11-30",
+  "weekLabel": "Semana 49",
+  "publishedAt": "2026-12-01T13:51:37.176Z",
   "prioridades": [
     {
-      "id": "id_avlnofyq",
-      "texto": "Validar si el picking por camada cambia el tamaño del depósito (Santiago)",
-      "tarea": "Cuantificar qué parte del volumen se puede despachar por camada completa, a partir de pedidos reales de Qlik. Recalcular posiciones de picking, frentes y m² con y sin camada. Evaluar si se necesita equipo específico (pinza de camadas, robot) y qué costo tiene.",
-      "entregable": "Comparación de escenarios de dimensionamiento con y sin picking por camada: m², posiciones, equipos,",
-      "fecha": "2026-10-26",
-      "responsable": "",
-      "semaforo": "amarillo",
-      "hecho": false
-    },
-    {
-      "id": "id_c5vyy7hm",
+      "id": "id_w8w0lgrr",
       "texto": "Informe GB",
       "tarea": "Consolidar las alternativas trabajadas con los consultores, ahora con plantas fijas. Comparar cada combinación por costo logístico total, nivel de servicio, inversión y riesgo. Llegar con una recomendación concreta, no solo con un menú de opciones.",
       "entregable": "Informe ejecutivo para GB con la decisión recomendada",
@@ -23,77 +13,104 @@
       "semaforo": "verde"
     },
     {
-      "id": "id_cv4z10yg",
+      "id": "id_j2qczlrj",
       "texto": "Segmentación clientes",
       "tarea": "Avanzar con la actualizacion de las bases para poder iniciar el proceso de segmentacion.",
       "entregable": "App para segmentacion",
-      "fecha": "2026-10-31",
+      "fecha": "2026-10-30",
       "responsable": "Martin Rodriguez",
-      "semaforo": "verde",
+      "semaforo": "amarillo",
       "hecho": false
     },
     {
-      "id": "id_nkzswzql",
+      "id": "id_1uxgyk21",
       "texto": "Nodos de Abastecimiento",
       "tarea": "Precisar con Daniel el concepto exacto y cómo lo nombra. Definir qué depósitos funcionan como nodo y con qué reglas: qué abastece cada uno, con qué frecuencia y con qué stock objetivo. Armar el plan de implementación con un piloto.",
       "entregable": "Definición del modelo, piloto y cronograma",
       "fecha": "2026-12-01",
       "hecho": false,
-      "semaforo": "verde"
+      "semaforo": "amarillo"
     }
   ],
   "riesgos": [
     {
-      "id": "id_hsale9da",
-      "semaforo": "rojo",
-      "avance": "Desarrollos de Qlik",
-      "estado": "• Demoras desarrollo de DRP y bases para segmentación de clientes.  (Aplica a prioridades 2,3 y 4)"
-    },
-    {
-      "id": "id_ztwjki3l",
+      "id": "id_j792nq31",
       "semaforo": "verde",
       "avance": "Inventario Cubo",
       "estado": "• Planificando para parada de envases"
+    },
+    {
+      "id": "id_2kkri51t",
+      "semaforo": "verde",
+      "avance": "RRHH",
+      "estado": "• Días de vacaciones SBosso\n• Incremento salarial PVillasusso."
+    },
+    {
+      "id": "id_qwzdlfxp",
+      "semaforo": "verde",
+      "avance": "Recupero de pallets. ",
+      "estado": "• Ver proceso. \n• Contratacion de persona adicional. "
+    },
+    {
+      "id": "id_8g3k7nge",
+      "semaforo": "verde",
+      "avance": "Proceso de facturacion RDC/DCA",
+      "estado": "• Ver quien y cuando se factura. \n• Sanitarios Senasa. Permisos de transito\n "
     }
   ],
   "necesito": [
     {
-      "id": "id_bwvgnthf",
+      "id": "id_cpaprgok",
       "semaforo": "amarillo",
       "avance": "Incorporacion de Muller",
       "estado": "• Acelerar proceso. "
-    },
-    {
-      "id": "id_9rxyjfc8",
-      "semaforo": "amarillo",
-      "avance": "Cargas YPF",
-      "estado": "• Revisemos la decisión. "
     }
   ],
   "avances": [
     {
-      "id": "id_zc3n56mr",
-      "semaforo": "verde",
-      "avance": "Siniestro Levaduras Chile",
-      "estado": "• No va a ser viable. \n• Camión detenido solo 6 hs por rotura. \n• Seguros no aptos para riesgos en cruce. \n• Quedamos con CD, ayudarla a buscar despachante nuevo"
-    },
-    {
-      "id": "id_5k7stenm",
+      "id": "id_cvdskp5s",
       "semaforo": "amarillo",
       "avance": "Sistemas",
-      "estado": "• QR: Funciona \n• Entorno ASA: Funcionando Graneles y HDC. Semana 49 lanzamos cajas\n• Cuadro tarifario: SUSPENDIDO hasta resolver otras implementaciones. \n• Seguimiento de clientes:  ¿?\n• Nota de pedido por reposición: ¿?\n• Apis Iflow. \n"
+      "estado": "• QR: Funciona en proceso de balanzas. No funciona en depositos externos. No da aviso a nadie aun.\n• Entorno ASA: Lanzamos prueba de cajas\n• Cuadro tarifario: SUSPENDIDO hasta resolver otras implementaciones. \n• Seguimiento de clientes:  ¿?\n• Nota de pedido por reposición: German capacitaba\n• Apis Iflow: Sin Avances\n• Maestros varios: Hay un avance, pero no tengo certezas de alcance\n"
     },
     {
-      "id": "id_7l9ro8ls",
-      "semaforo": "amarillo",
-      "avance": "Cubo",
-      "estado": "Resumen para dirección, cubo, semana 47 (16/11 al 22/11)\n\nBaterías: es el principal límite. El fin de semana previo cada shuttle pasó 40-60% del tiempo cargando (debería ser 6-7%). Cargan en 2 a 4 hs (a veces 5 a 9), no en 90 min como informa AFG. Con la carga automática (desde el 16/11) se repiten los momentos sin carros con batería. Se operó con 1 a 3 carros, y el viernes 20 con el carro 3 en manual.\nCarros 3 y 4: el carro 3 tiene baterías con vida útil incorrecta (repuestos ya en planta). El carro 4 se apaga solo (posibles pulsadores de arranque) y falla cada vez más, por lo que se escaló por mail a Logiqs. El carro 1 mejoró con la calibración.\nIngreso: el martes 17 la tasa fue 4,1. Pasaron 343 pallets por T2 y solo 223 ingresaron (~50% de los 450 contratados), con ~120 rechazos (70-90 reales, por reingresos).\nRechazos y stock: los rechazos son por gálibo (se reingresan hasta 3 veces y luego quedan en el depósito 3) y por sistema (etiqueta mal ubicada o borrosa, sobre todo en productos nuevos). Aparecieron 7 pallets que RSOFT ubicaba en el 3 pero estaban dentro del cubo, y se registran los pallets cruzados desde el 13/11.\nPulmón y bahías: el pulmón se saturó (60-70 pallets el miércoles) y el viernes se volvió a almacenar en el 3. Las bahías 52, 53 y 58 trabaron pallets porque la madera engancha en los encausadores, que no todas tienen.\nElevador 1 (sur): falló la noche del lunes 16 (ingreso parado de 0 a 2 hs) y se pararon el sur y el norte ~2,5 hs cada uno para ajustar racks. El fin de semana volvió a fallar. El cubo estuvo sin ingreso ni egreso al menos desde el domingo 22 a las 23:46 hasta el lunes 23 a las 14:47 (≥15 hs). Causa probable: relé de leva pegado y una mala maniobra en la reparación.\nSoporte: AFG dejó de brindar asistencia (jueves 19) y exige una PC adicional porque pierde la conexión remota (posible causa del cierre de la sesión 245 del lunes 16). Germán activó a ingeniería y sistemas sigue el tema. El domingo a la noche no había técnico y el eléctrico no respondía la radio.\nDespachos: se priorizaron egresos el miércoles y el viernes, con 4 pedidos sin consolidar, 2 de ellos repartos del día esperando desde las 8.",
-      "adjuntos": []
+      "id": "id_fwl9bata",
+      "semaforo": "verde",
+      "avance": "Siniestro Levaduras Chile",
+      "estado": "• Semana proxima viene Jorge Lancioni a planta.  \n• Propone su gente de legales para adaptar póliza para cruce\n• Buscar nuevo despachante. \n• "
+    },
+    {
+      "id": "id_ngqgg1pg",
+      "semaforo": "verde",
+      "avance": "Desarrollos de Qlik: ",
+      "estado": "• DRP: Sincronización de expectativas con Esteban. Inicio el armado. Va a sumar simulador de costos (Directo vs a través de TSP)\n• Segmentación de demanda: Faltan las bases. "
+    },
+    {
+      "id": "id_a4szdjqk",
+      "semaforo": "verde",
+      "avance": "Cargas YPF",
+      "estado": "• Comenzamos el proceso de configuración de app a los choferes. \n• Se desactiva surtidor LL esta semana. \n• Apertura de cuentas. "
+    },
+    {
+      "id": "id_svch6fw6",
+      "semaforo": "verde",
+      "avance": "",
+      "estado": "• "
     }
   ],
   "proyectos": [
     {
-      "id": "id_bvcmyy26",
+      "id": "id_r1pyruw0",
+      "texto": "",
+      "tarea": "",
+      "entregable": "",
+      "fecha": "",
+      "responsable": "",
+      "semaforo": "verde",
+      "hecho": false
+    },
+    {
+      "id": "id_y1npxau3",
       "texto": "",
       "tarea": "",
       "entregable": "",
