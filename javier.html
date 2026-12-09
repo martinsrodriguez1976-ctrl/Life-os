@@ -57,6 +57,7 @@
   .psem.verde{background:#E6F2EB;color:#237048;} .psem.verde::before{background:#2F8F5B;}
   .psem.amarillo{background:#F5EDDD;color:#8A6420;} .psem.amarillo::before{background:#C68A2E;}
   .psem.rojo{background:#F7E7E4;color:#A83B31;} .psem.rojo::before{background:#C24A3F;}
+.psem.encurso{background:#EEEBE6;color:#615B51;} .psem.encurso::before{background:#8B8273;}
 </style>
 </head>
 <body>
@@ -67,7 +68,7 @@
 </div>
 <div id="imgLightbox" onclick="this.style.display='none';this.innerHTML='';"></div>
 <script>
-const SEMAFORO_EMOJI = { rojo:'🔴', amarillo:'🟡', verde:'🟢' };
+const SEMAFORO_EMOJI = { rojo:'🔴', amarillo:'🟡', encurso:'⚪', verde:'🟢' };
 const SECTIONS = [
   {key:'riesgos', label:'Riesgos y bloqueos'},
   {key:'necesito', label:'Necesito de vos'},
@@ -114,7 +115,7 @@ function render(data){
       html += '<div class="ptable-wrap"><table class="ptable"><thead><tr><th>#</th><th>Tema</th><th>Tareas concretas</th><th>Entregable</th><th>Horizonte</th></tr></thead><tbody>';
       data.prioridades.forEach(function(p, i){
         var nl = function(t){ return esc(t).replace(/\n/g,'<br>'); };
-        html += '<tr class="' + (p.hecho?'done':'') + '"><td class="n">' + (i+1) + '</td><td class="t">' + esc(p.texto||'(sin tema)') + (p.hecho?' <span class="hecho">Hecho</span>':'') + '</td><td>' + nl(p.tarea) + '</td><td>' + nl(p.entregable) + '</td><td class="f">' + esc(fmtDay(p.fecha)) + (p.responsable ? '<div><span class="powner">' + esc(p.responsable) + '</span></div>' : '') + '<div><span class="psem ' + (p.semaforo||'verde') + '">' + ({verde:'OK',amarillo:'Atención',rojo:'Crítico'}[p.semaforo||'verde']) + '</span></div></td></tr>';
+        html += '<tr class="' + (p.hecho?'done':'') + '"><td class="n">' + (i+1) + '</td><td class="t">' + esc(p.texto||'(sin tema)') + (p.hecho?' <span class="hecho">Hecho</span>':'') + '</td><td>' + nl(p.tarea) + '</td><td>' + nl(p.entregable) + '</td><td class="f">' + esc(fmtDay(p.fecha)) + (p.responsable ? '<div><span class="powner">' + esc(p.responsable) + '</span></div>' : '') + '<div><span class="psem ' + (p.semaforo||'verde') + '">' + ({verde:'OK',encurso:'En curso',amarillo:'Atención',rojo:'Crítico'}[p.semaforo||'verde']) + '</span></div></td></tr>';
       });
       html += '</tbody></table></div>';
     }
@@ -162,7 +163,7 @@ function render(data){
     html += '<div class="ptable-wrap"><table class="ptable"><thead><tr><th>#</th><th>Proyecto</th><th>Tareas concretas</th><th>Entregable</th><th>Horizonte</th></tr></thead><tbody>';
     py.forEach(function(p, i){
       var nl = function(t){ return esc(t).replace(/\n/g,'<br>'); };
-      html += '<tr class="' + (p.hecho?'done':'') + '"><td class="n">' + (i+1) + '</td><td class="t">' + esc(p.texto||'(sin nombre)') + (p.hecho?' <span class="hecho">Terminado</span>':'') + '</td><td>' + nl(p.tarea) + '</td><td>' + nl(p.entregable) + '</td><td class="f">' + esc(fmtDay(p.fecha)) + (p.responsable ? '<div><span class="powner">' + esc(p.responsable) + '</span></div>' : '') + '<div><span class="psem ' + (p.semaforo||'verde') + '">' + ({verde:'OK',amarillo:'Atención',rojo:'Crítico'}[p.semaforo||'verde']) + '</span></div></td></tr>';
+      html += '<tr class="' + (p.hecho?'done':'') + '"><td class="n">' + (i+1) + '</td><td class="t">' + esc(p.texto||'(sin nombre)') + (p.hecho?' <span class="hecho">Terminado</span>':'') + '</td><td>' + nl(p.tarea) + '</td><td>' + nl(p.entregable) + '</td><td class="f">' + esc(fmtDay(p.fecha)) + (p.responsable ? '<div><span class="powner">' + esc(p.responsable) + '</span></div>' : '') + '<div><span class="psem ' + (p.semaforo||'verde') + '">' + ({verde:'OK',encurso:'En curso',amarillo:'Atención',rojo:'Crítico'}[p.semaforo||'verde']) + '</span></div></td></tr>';
     });
     html += '</tbody></table></div>';
   } else {
