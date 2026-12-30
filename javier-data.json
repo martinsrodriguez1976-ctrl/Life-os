@@ -1,110 +1,40 @@
 {
-  "weekKey": "2026-12-07",
-  "weekLabel": "Semana 50",
-  "publishedAt": "2026-12-09T11:39:22.440Z",
+  "weekKey": "2026-12-28",
+  "weekLabel": "Semana 53",
+  "publishedAt": "2026-12-30T11:56:03.393Z",
   "prioridades": [
     {
-      "id": "id_j4je1yox",
-      "texto": "Informe GB",
-      "tarea": "Consolidar las alternativas trabajadas con los consultores, ahora con plantas fijas. Comparar cada combinación por costo logístico total, nivel de servicio, inversión y riesgo. Llegar con una recomendación concreta, no solo con un menú de opciones.",
-      "entregable": "Informe ejecutivo para GB con la decisión recomendada",
-      "fecha": "2026-10-28",
-      "hecho": false,
-      "semaforo": "verde",
-      "responsable": "Martin Rodriguez"
-    },
-    {
-      "id": "id_yjd831vb",
+      "id": "id_7lxzqg8z",
       "texto": "Segmentación clientes",
       "tarea": "Avanzar con la actualización de las bases para poder iniciar el proceso de segmentacion.",
       "entregable": "App para segmentacion",
       "fecha": "2026-12-18",
       "responsable": "Flavia Novoa",
-      "semaforo": "amarillo",
+      "semaforo": "encurso",
       "hecho": false
     },
     {
-      "id": "id_dnoixi7g",
+      "id": "id_boesewvq",
       "texto": "Nodos de Abastecimiento",
       "tarea": "Precisar con Daniel el concepto exacto y cómo lo nombra. Definir qué depósitos funcionan como nodo y con qué reglas: qué abastece cada uno, con qué frecuencia y con qué stock objetivo. Armar el plan de implementación con un piloto.",
       "entregable": "Definición del modelo, piloto y cronograma",
       "fecha": "2026-12-18",
       "hecho": false,
-      "semaforo": "amarillo",
+      "semaforo": "encurso",
       "responsable": "Flavia Novoa"
     },
     {
-      "id": "id_d9ky2iyo",
-      "texto": "GPO 2027",
-      "tarea": "Propuesta.",
-      "entregable": "Propuesta GPO 2027",
-      "fecha": "2026-12-18",
-      "hecho": false,
-      "semaforo": "verde",
-      "responsable": "Flavia Novoa"
-    },
-    {
-      "id": "id_mwuetnbz",
+      "id": "id_oxx4sudw",
       "texto": "Informe Claude: entregas no convenientes por costo",
       "tarea": "Armar costo margen de entregas por cliente",
       "entregable": "Informe",
       "fecha": "2026-12-23",
       "hecho": false,
-      "semaforo": "verde",
+      "semaforo": "amarillo",
       "responsable": "Martin Rodriguez"
     },
     {
-      "id": "id_0vywzp2v",
-      "texto": "Escenarios entrega graneles: Graba vs Córdoba",
-      "tarea": "",
-      "entregable": "Escenarios",
-      "fecha": "2026-12-25",
-      "hecho": false,
-      "semaforo": "verde",
-      "responsable": "Flavia Novoa"
-    },
-    {
-      "id": "id_92nwsrc8",
-      "texto": "Recupero de pallets",
-      "tarea": "",
-      "entregable": "",
-      "fecha": "2026-12-31",
-      "hecho": false,
-      "semaforo": "amarillo",
-      "responsable": "Martin Kisser"
-    },
-    {
-      "id": "id_crqlclor",
-      "texto": "POL carga en forres, nosotros tampoco",
-      "tarea": "Eliminar la carga de Gasoil de RDC en Forres. ",
-      "entregable": "Fin del proceso. ",
-      "fecha": "2026-12-31",
-      "hecho": false,
-      "semaforo": "verde",
-      "responsable": "Sebastian Bosso"
-    },
-    {
-      "id": "id_uwnzev95",
-      "texto": "Necesidades de logística según forma de facturación",
-      "tarea": "Mapeo completo de inconvenientes en proceso. Facturas/ Senasa/ etiquetas. ",
-      "entregable": "Documento con recomendaciones",
-      "fecha": "2026-12-31",
-      "hecho": false,
-      "semaforo": "verde",
-      "responsable": "Flavia Novoa"
-    },
-    {
-      "id": "id_1adukxhm",
-      "texto": "INC – reparto boca a boca",
-      "tarea": "Hablado con Jorge: lo resuelve y vuelve a la entrega centralizada. Jorge tomó el tema; Martín informa avance.",
-      "entregable": "Definicion",
-      "fecha": "",
-      "hecho": false,
-      "semaforo": "verde",
-      "responsable": "Jorge Dassie"
-    },
-    {
-      "id": "id_5vlxco96",
+      "id": "id_ba5zpvvv",
       "texto": "QR Entregas",
       "tarea": "Proyecto que se necesitaría: mockup y flujos.",
       "entregable": "Mockup y flujos",
@@ -112,20 +42,11 @@
       "hecho": false,
       "semaforo": "verde",
       "responsable": "Martin Rodriguez"
-    },
-    {
-      "id": "id_1oh78zzj",
-      "texto": "El Abasto del Campo",
-      "tarea": "Ver con el dueño qué pasó.",
-      "entregable": "",
-      "fecha": "",
-      "hecho": false,
-      "semaforo": "verde"
     }
   ],
   "riesgos": [
     {
-      "id": "id_etpxrg6y",
+      "id": "id_5osa7gke",
       "semaforo": "rojo",
       "avance": "Elevadores Wagner venta",
       "estado": "• Continúan los elevadores en LL. Distribuidor no retira. (Desde 28 Mayo 2026) \n• Si no lo van a usar procedemos a la venta",
@@ -147,51 +68,51 @@
           "esImagen": true
         }
       ]
-    },
-    {
-      "id": "id_1vyvs82p",
-      "semaforo": "verde",
-      "avance": "Consultoria E2E VM",
-      "estado": "• Cierro con Do Better. \n• Riesgo provisión de información. "
     }
   ],
   "necesito": [
     {
-      "id": "id_yhza0wgs",
-      "semaforo": "amarillo",
+      "id": "id_t7ynh0mr",
+      "semaforo": "rojo",
       "avance": "Incorporacion de Muller",
-      "estado": "• Acelerar proceso. "
+      "estado": "• Hable con Adrian. Activo proceso. RRHH no me quiso dar banda salarial, se lo apsa a cristina"
     }
   ],
   "avances": [
     {
-      "id": "id_lwlye1qm",
-      "semaforo": "verde",
-      "avance": "Picking deposito 3",
-      "estado": "• Arribo la estrichadora. Esta en mantenimiento\n• Comenzó proceso de desarmado de racks en área de picking"
-    },
-    {
-      "id": "id_6g9na1wm",
-      "semaforo": "verde",
-      "avance": "Pedidos picking y promos",
-      "estado": "• Salieron el lunes los primeros pedidos de picking de MH\n• Salieron ya 8 pedidos de promo regalo budines diciembre"
-    },
-    {
-      "id": "id_cod8zzn7",
-      "semaforo": "verde",
-      "avance": "Carga combustible en YPF",
-      "estado": "• Apertura de cuenta en YPF en curso. (Restan 5 dias aproximadamente). "
-    },
-    {
-      "id": "id_748cxgdp",
+      "id": "id_y6eumcg9",
       "semaforo": "amarillo",
       "avance": "Sistemas",
-      "estado": "• QR:\n• Entorno ASA: Lanzamos prueba de cajas. Funcionamiento aparente ok. \n• Cuadro tarifario: SUSPENDIDO hasta resolver otras implementaciones. \n• Seguimiento de clientes:  Enviaron una maqueta y comenzamos procesos de reuniones y revisiones. \n• Nota de pedido por reposición: Capacitacion realizada. En proceso de prueba. Funciona bien aparentemente. \n• Apis Iflow: Sin Avances\n• Maestros varios: Hay un avance, pero no tengo certezas de alcance\n"
+      "estado": "• QR: Sistemas esta verificando base de telefono. En RDC vendedores. En Danica, los clientes que ya ha pasado comercial. En munro aun no funciona Simov mediante QR\n• Entorno ASA: Funciona. Con detalles. No aparece la NPR en el mismo deposito que las OC. Hay que buscarlas o poner filtro personalizado para cada operador. Terminando detalles de ASA Danica. \n• Seguimiento de clientes:  Maqueta en revision de Customer Service. Desarrollando app.\n• Maestros varios: Hay un avance, pero no tengo certezas de alcance.\n"
+    },
+    {
+      "id": "id_xxyw1wo0",
+      "semaforo": "verde",
+      "avance": "Inventarios:",
+      "estado": "• Cubo: Se iba a hacer 29/12 por la noche. pero a las 23:30hs aun seguia sacando pedidos. \n• Deposito 3: "
+    },
+    {
+      "id": "id_h0ss5plg",
+      "semaforo": "verde",
+      "avance": "Cambios procesos ruteos",
+      "estado": "• Reorganizacion estructural de procesos: \n• VM, comenzo Juan a hacer OC. No depende mas de esperar que customer le pase las ordenes. Agilidad, mejor respuesta. Aprovechamiento de camiones mas baratos. \n• Munro: Unificación proceso amba y caba, entre Diego y Martin."
+    },
+    {
+      "id": "id_bpowsmtd",
+      "semaforo": "verde",
+      "avance": "Pickeo Log. Pilar",
+      "estado": "• Traspaso de operación de pickeo. \n• Reducción de 4 a 3 personas. Idem costo consultora. pero un fee de 20% y no de 30%.\n• Optimización de proceso. "
+    },
+    {
+      "id": "id_wq5ziw14",
+      "semaforo": "verde",
+      "avance": "YPF",
+      "estado": "• Cuentas en YPF abiertas. Configurando apps en los celulares de los choferes. Luego pruebas de cargas. Lo gestiona directo Gustavo. \n• Camion propio SDE: Abriendo cuenta. Viendo posibilidad de cambio de unidad. No tiene ITV para circular por la ruta. \n• Camión POL: En primer instancia abrimos cuenta en YPF ruta. Le vamos a debitar de su factura. Tiene enero Sebastián para ver como reemplaza con otro transporte. "
     }
   ],
   "proyectos": [
     {
-      "id": "id_atvrzh6t",
+      "id": "id_2yp0s9pz",
       "texto": "",
       "tarea": "",
       "entregable": "",
@@ -201,7 +122,27 @@
       "hecho": false
     },
     {
-      "id": "id_1h4lrrqg",
+      "id": "id_l64d6pgp",
+      "texto": "",
+      "tarea": "",
+      "entregable": "",
+      "fecha": "",
+      "responsable": "",
+      "semaforo": "verde",
+      "hecho": false
+    },
+    {
+      "id": "id_mw82m306",
+      "texto": "",
+      "tarea": "",
+      "entregable": "",
+      "fecha": "",
+      "responsable": "",
+      "semaforo": "verde",
+      "hecho": false
+    },
+    {
+      "id": "id_xq97ejew",
       "texto": "",
       "tarea": "",
       "entregable": "",
